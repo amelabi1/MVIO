@@ -1,0 +1,44 @@
+%YAML:1.0
+---
+max_features: 100
+feature_spacing: 25
+fast_threshold: 10
+feature_detector: "fast"
+shi_tomasi_quality: 0.01
+pixel_distance_threshold: 20.0
+win_size: 21
+max_iteration: 30
+track_precision: 0.01
+use_imu_prediction_for_klt: 1
+temporal_fb_threshold: 0.8
+use_feature_quality_gate: 1
+minimum_fast_response: 20.0
+observer_fb_threshold: 0.02
+feature_quality_retention: 0.90
+feature_quality_min_median_response: 50.0
+use_low_feature_mode: 1
+low_feature_enter_active_count: 8
+low_feature_target_total_features: 120
+normal_target_total_features: 50
+low_feature_mode_feature_spacing: 18
+low_feature_mode_pixel_distance_threshold: 15.0
+low_feature_shi_tomasi_quality: 0.005
+Observer:
+   rotationGain: 1.0
+   initialSceneDepth: 1.8
+   reprojectionGate:
+      absolutePx: 5.0
+      mahalanobis: 6.3
+      measurementSigmaPx: 1.7
+   bearingMeasurement:
+      pixelNoiseStdPx: 0.5
+      covarianceFloor: 1.0e-7
+   processNoise:
+      model: "constant"
+      gyroscopeNoiseDensity: 1.6968e-4
+      accelerometerNoiseDensity: 2.0e-3
+      covarianceFloor: 1.0e-6
+      constantModel:
+         velocity: 3.0e-7
+         eta: 4.0e-6
+         landmark: 1.0e-6

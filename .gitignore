@@ -1,0 +1,10 @@
+build/
+build_*/
+bin/
+results/
+logs/
+peak_calibration_runs/
+*.csv
+*.log
+startup_metadata.txt
+__pycache__/
